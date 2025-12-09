@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Majestic Lord Graphix — Portfolio</title>
+<link rel="icon" type="image/png" href="fi.png">
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #0d0d0d;
+        color: white;
+    }
+    header {
+        padding: 20px;
+        background: #111;
+        text-align: center;
+        font-size: 24px;
+        font-weight: bold;
+        letter-spacing: 1px;
+    }
+    nav {
+        text-align: center;
+        background: #141414;
+        padding: 10px 0;
+    }
+    nav a {
+        color: #bbb;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    nav a:hover {
+        color: white;
+    }
+    .hero {
+        text-align: center;
+        padding: 80px 20px;
+        background: linear-gradient(to bottom right, #222, #000);
+    }
+    .hero h1 {
+        font-size: 40px;
+        margin-bottom: 10px;
+    }
+    .hero p {
+        font-size: 18px;
+        color: #ccc;
+    }
+    .section {
+        padding: 50px 20px;
+        max-width: 1100px;
+        margin: auto;
+    }
+    .section h2 {
+        text-align: center;
+        margin-bottom: 30px;
+        font-size: 32px;
+    }
+    /* Portfolio grid */
+    .portfolio {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+    .portfolio div {
+        background: #1a1a1a;
+        padding: 20px;
+        border-radius: 10px;
+        text-align: center;
+    }
+    .portfolio img {
+        width: 100%;
+        border-radius: 10px;
+        margin-bottom: 10px;
+    }
+    /* Services */
+    .services div {
+        background: #1a1a1a;
+        padding: 20px;
+        border-radius: 10px;
+        margin-bottom: 15px;
+    }
+    /* Contact */
+    .contact input, .contact textarea {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        background: #161616;
+        border: 1px solid #333;
+        border-radius: 8px;
+        color: white;
+    }
+    .contact button {
+        width: 100%;
+        padding: 12px;
+        background: gold;
+        border: none;
+        font-size: 18px;
+        border-radius: 8px;
+        cursor: pointer;
+        color: black;
+        font-weight: bold;
+    }
+    footer {
+        background: #111;
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+        color: #888;
+    }
+</style>
+</head>
+
+<body>
+
+<header>Majestic Lord Graphix</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>Graphic Designer & Video Editor</h1>
+    <p>I create professional graphics, clean designs, and cinematic video edits for brands and creators.</p>
+</section>
+
+<section class="section" id="about">
+    <h2>About Me</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+        I am a creative graphic designer and video editor focused on delivering high-quality designs, 
+        brand identity, marketing content, and video edits that help businesses stand out.
+    </p>
+</section>
+
+<section class="section" id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="portfolio">
+        <div>
+            <img src="fi.png" alt="work">
+            <p>Logo Design</p>
+        </div>
+        <div>
+            <img src="majestic lord graphix photo.png" alt="work">
+            <p>Brand Ceo picture </p>
+        </div>
+        <div>
+            <video src="VID-20251127-WA0174.mp4" controls loop alt="work"></video>
+            <p>Video Editing</p>
+        </div>
+        <div>
+            <img src="https://via.placeholder.com/400x300" alt="work">
+            <p>Branding Design</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="services">
+    <h2>Services</h2>
+    <div class="services">
+        <div><strong>Logo & Branding</strong><br>Professional logos, brand identity kits.</div>
+        <div><strong>Flyer & Poster Design</strong><br>Clean, modern promotional graphics.</div>
+        <div><strong>Video Editing</strong><br>Cinematic edits, reels, ads, visual storytelling.</div>
+        <div><strong>Social Media Designs</strong><br>Content packs, banners, thumbnails.</div>
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact" style="max-width:600px;margin:auto;">
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <button>Send Message</button>
+    </div>
+</section>
+
+<footer>
+    © 2025 Majestic Lord Graphix — All Rights Reserved
+</footer>
+
+</body>
+</html>
